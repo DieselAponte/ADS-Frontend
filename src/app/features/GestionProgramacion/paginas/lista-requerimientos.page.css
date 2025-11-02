@@ -1,0 +1,11 @@
+.table-wrapper {
+  overflow: auto;
+}
+
+.mt {
+  margin-top: 16px;
+}
+
+table {
+  width: 100%;
+}

@@ -1,0 +1,19 @@
+.login-wrapper {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  width: 360px;
+}
+
+.full {
+  width: 100%;
+}
+
+.error {
+  color: #c62828;
+  margin-bottom: 8px;
+}
